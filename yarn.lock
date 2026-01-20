@@ -4583,6 +4583,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@material-symbols/svg-300@npm:^0.17.0":
+  version: 0.17.4
+  resolution: "@material-symbols/svg-300@npm:0.17.4"
+  checksum: 2bad4534e139ef6136ec41d9d0ae6f56e7be19a39a7424baa8ef1f5a1206878137f0b56bbc493d24c3388c5c9b9af64a50d0441fefadc9ac5a8689f442e8031b
+  languageName: node
+  linkType: hard
+
 "@mrmlnc/readdir-enhanced@npm:^2.2.1":
   version: 2.2.1
   resolution: "@mrmlnc/readdir-enhanced@npm:2.2.1"
@@ -9742,9 +9749,9 @@ __metadata:
   linkType: hard
 
 "diff@npm:^5.0.0, diff@npm:^5.1.0":
-  version: 5.1.0
-  resolution: "diff@npm:5.1.0"
-  checksum: c7bf0df7c9bfbe1cf8a678fd1b2137c4fb11be117a67bc18a0e03ae75105e8533dbfb1cda6b46beb3586ef5aed22143ef9d70713977d5fb1f9114e21455fba90
+  version: 5.2.2
+  resolution: "diff@npm:5.2.2"
+  checksum: a1af5d6322ca6312279369665b5a9e6d54cd2aed42729a30523e174ccd14661a752bf10d75deec8763964cab3df3787fe816f88e9de7ee8fe774852007269d88
   languageName: node
   linkType: hard
 
@@ -20561,6 +20568,7 @@ __metadata:
     "@babel/preset-env": ^7.23.6
     "@babel/preset-react": ^7.23.3
     "@babel/preset-typescript": ^7.23.3
+    "@material-symbols/svg-300": ^0.17.0
     "@primer/octicons": ^18.3.0
     "@types/node": ^20.9.0
     "@types/react": ^18.0.21
